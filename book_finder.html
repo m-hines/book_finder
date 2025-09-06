@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Book and Author Finder</title>
+        <link rel="stylesheet" href="./book_finder.css">
+        <script src="./book_finder.js" defer></script>
+    </head>
+    <body>
+        <div id="main_div">
+        <h1 id="heading">Book Finder</h1>
+        <h3>This program uses the <a href="https://openlibrary.org/developers/api">OpenLibrary API</a>.</h3>
+            <form>
+                <label for="general_search">Make a general search:</label>
+                <input id="general_search" type="text" placeholder="search text here">
+            </form>
+            <br>
+            <form>
+                <label for="book_title">Find info on a title:</label>
+                <input id="book_title" type="text" placeholder="book title here">
+            </form>
+            <br>
+            <form>
+                <label for="author_name">Find books written by author:</label>
+                <input id="author_name" type="text" placeholder="author name here">
+            </form>
+            <br>
+            <form>
+                <label for="subject_search">Search for a book on a subject:</label>
+                <input id="subject_search" type="text" placeholder="subject text here">
+            </form>
+            <p>===========</p>
+        </div>
+    </body>
+</html>

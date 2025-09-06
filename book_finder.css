@@ -1,0 +1,14 @@
+#main_div {
+    text-align: center;
+    font-size: 24px;
+}
+.info {
+    text-align: center;
+    font-size: 16px;
+}
+.image {
+    height: 300px;
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+}
